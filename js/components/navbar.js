@@ -54,6 +54,7 @@ else if(window.location.pathname.endsWith('/analysis-fgc.html')
 || window.location.pathname.endsWith('/game-cooking.html')
 || window.location.pathname.endsWith('/analysis-sf6.html')
 || window.location.pathname.endsWith('/aeon.html')
+|| window.location.pathname.endsWith('/machinations.html')
 )
 {
     navElem = document.getElementById("blog");
