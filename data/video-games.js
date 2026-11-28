@@ -57,6 +57,18 @@ const videoGameDatas =
     //     "role": "Programmer, Producer, Designer",
     // }, 
     {
+        "name" : "CCC: Forgotten Genesis",
+        "image1": "/img/video-games/CCC/CCCSplashImage.png",
+        "link": "video-games/CCC.html",
+        "filter-type": "all GDD",
+        "tags": ["Game Design Document"],
+        "description":`A game pitch for a horror themed tactics game. Intially created as a concept but I will bring it to life on day.`,
+        "type": "Game Pitch, Tactics Game",
+        "timeline": "November 2025 - Current",
+        "role": "Lead Designer",
+    },
+    
+    {
         "name" : "Gears of War Fan TTRPG",
         "image1": "/img/video-games/key-art/GoWTTRPG_keyart.jpg",
         "link": "video-games/gow-ttrpg.html",
@@ -67,6 +79,17 @@ const videoGameDatas =
         "timeline": "November 2024 - March 2025",
         "role": "Solo project",
     }, 
+    {
+        "name" : "Cyber Pop: Neon",
+        "image1": "/img/video-games/CPN/CPNSplash3.png",
+        "link": "video-games/CyberPopNeon.html",
+        "filter-type": "all GDD",
+        "tags": ["Game Design Document"],
+        "description":`A Computer Role Playing Game (CRPG) set in my own cyberpunk universe, created as a design exercise.`,
+        "type": "GDD",
+        "timeline": "August 2024",
+        "role": "Solo project",
+    },
     // {
     //     "name" : "Ball Brawl",
     //     "image1": "/img/video-games/key-art/ball-brawl-keyart.png",
@@ -110,4 +133,6 @@ const videoGameDatas =
     //     "description": "An in person playtest for the boardgame 'Quantum' and it's new expansion.",
     //     "timeline": "October 2026",
     // }, 
+
+    
 ]

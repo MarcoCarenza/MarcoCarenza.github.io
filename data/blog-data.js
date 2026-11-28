@@ -2,6 +2,15 @@ const blogDatas =
 [
      
     {
+        "name" : "Machinations Diagrams",
+        "image1": "/img/blog/Machinations/CatMachinations.png",
+        "link": "blog/machinations.html",
+        "filter-type": "all gdd",
+        "tags": ["System Design", "Design Tool"],
+        "description": "An exploration of system design through the Machinations Software. I created a few systemic games for my economics for game designer's class ran by Alexander King.",
+        "timeline": "March 2026",
+    }, 
+    {
         "name" : "Fighting games and the Fighting Game Community",
         "image1": "/img/blog/analysis-fgc/analysis-fgc-keyart.jpg",
         "link": "blog/analysis-fgc.html",
@@ -37,4 +46,5 @@ const blogDatas =
         "description": "A game design document based on an exercise for students applying to the Master Jeux et médias intéractifs numériques at the Conservatoire National des Arts et Métiers, Angoulême, France.",
         "timeline": "September 2024",
     }, 
+
 ]
