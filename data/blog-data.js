@@ -1,15 +1,7 @@
 const blogDatas = 
 [
      
-    {
-        "name" : "Machinations Diagrams",
-        "image1": "/img/blog/Machinations/CatMachinations.png",
-        "link": "blog/machinations.html",
-        "filter-type": "all gdd",
-        "tags": ["System Design", "Design Tool"],
-        "description": "An exploration of system design through the Machinations Software. I created a few systemic games for my economics for game designer's class ran by Alexander King.",
-        "timeline": "March 2026",
-    }, 
+    
     {
         "name" : "Fighting games and the Fighting Game Community",
         "image1": "/img/blog/analysis-fgc/analysis-fgc-keyart.jpg",
@@ -18,6 +10,15 @@ const blogDatas =
         "tags": ["Analysis", "Fighting games"],
         "description": "An analysis on Fighting games and its community diverged from other competitive video game genres.",
         "timeline": "May 2026",
+    }, 
+    {
+        "name" : "Machinations Diagrams",
+        "image1": "/img/blog/Machinations/CatMachinations.png",
+        "link": "blog/machinations.html",
+        "filter-type": "all gdd",
+        "tags": ["System Design", "Design Tool"],
+        "description": "An exploration of system design through the Machinations Software. I created a few systemic games for my economics for game designer's class ran by Alexander King.",
+        "timeline": "March 2026",
     }, 
     {
         "name" : "The Game Known as Cooking",
